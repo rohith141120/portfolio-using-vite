@@ -1,0 +1,295 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f4f4f4;
+  min-height: 100vh;
+}
+
+/* Header Styles */
+header {
+  background-color: #2563eb;
+  color: white;
+  padding: 1.5rem 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 1rem;
+}
+
+header img.profile {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid white;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+header .links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+header .links a:hover {
+  color: #dbeafe;
+}
+
+/* Main Content Styles */
+main {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+section h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #2563eb;
+  padding-bottom: 0.25rem;
+}
+
+section p,
+section ul {
+  margin-left: 1.5rem;
+}
+
+section ul {
+  list-style-type: disc;
+  margin-top: 0.5rem;
+}
+
+section ul li {
+  margin-bottom: 0.5rem;
+}
+
+section ul li strong {
+  font-weight: 600;
+}
+
+/* Skills Section Styles */
+.skills-section .skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.skills-section .skills-card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skills-section .skills-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.skills-section .skills-card h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #2563eb;
+}
+
+.skills-section .skills-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.skills-section .skill-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+}
+
+.skills-section .skill-icon {
+  font-size: 1.5rem;
+  margin-right: 0.75rem;
+  color: #2563eb;
+}
+
+/* Responsive Design for Skills */
+@media (max-width: 768px) {
+  .skills-section .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-section .skills-card {
+    padding: 1rem;
+  }
+  
+  .skills-section .skill-item {
+    font-size: 0.95rem;
+  }
+}
+
+/* Card Styles for Experience, Projects, Education, Certifications */
+.card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.experience-item h3,
+.project-item h3,
+.education-item h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.experience-item p,
+.project-item p,
+.education-item p {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+.project-item img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+}
+
+.project-item a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.project-item a:hover {
+  text-decoration: underline;
+}
+
+/* Education and Certifications Styles */
+.education-item,
+.certification-item {
+  margin-bottom: 1rem;
+}
+
+.education-item h3,
+.certification-item {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.education-item p,
+.certification-item p {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* Grid for Experience, Projects, and Education */
+.experience-grid,
+.project-grid,
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+/* Footer Styles */
+footer {
+  background-color: #1f2937;
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+}
+
+footer p {
+  font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  header .container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  header img.profile {
+    margin: 0 auto;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+
+  section h2 {
+    font-size: 1.5rem;
+  }
+
+  main {
+    margin: 1rem auto;
+    padding: 0 0.5rem;
+  }
+
+  header .links a {
+    display: block;
+    margin: 0.5rem 0;
+  }
+
+  .card {
+    padding: 0.75rem;
+  }
+
+  .experience-grid,
+  .project-grid,
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+}
